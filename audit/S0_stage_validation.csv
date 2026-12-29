@@ -1,0 +1,33 @@
+﻿check_id,category,description,observed,expected,status
+V00,technical,Both source repositories have complete history and clean worktrees,"clean=True, shallow=False","clean=True, shallow=False",PASS
+V00b,technical,Demodulator configuration groups are summarized,4,4,PASS
+V01,technical,All raw TXT records are audited,50,50,PASS
+V02,technical,Every file has four channel-audit rows,200,200,PASS
+V03,technical,Loaded cases have both demodulator records,cases=22,22 paired cases,PASS
+V03b,technical,Dual-point coordinates and per-point force semantics are resolved,"dual_cases=8, force_ok=True",8 resolved dual cases; F_total=2*m*9.8,PASS
+V03c,technical,All external evidence hashes match,4,4,PASS
+V04,technical,Mapping cross-table has unique channel-point keys,51,51,PASS
+V04b,technical,User-confirmed mapping A is complete,8,8 channels; A selected for all points,PASS
+V04c,technical,All 50 structural coordinates match user fig2,50,50,PASS
+V05,technical,Raw historical content hashes match,44,44,PASS
+V06,technical,No-load records match across repositories,6,6,PASS
+V07,technical,No unparsable data rows,0,0,PASS
+V08,technical,No peak-count/value-count mismatch rows,0,0,PASS
+V09,technical,No non-finite wavelength values,0,0,PASS
+V10,technical,No duplicate or non-monotonic timestamps,0,0,PASS
+V10b,data_warning,Time gaps greater than twice the median sampling interval,2,0 preferred; all gaps retained for review,WARN
+V11,technical,Variable peak-count groups are explicitly flagged,24,>0; no rows removed,PASS
+V11b,data_warning,Files/channels with non-expected peak counts,24,0 preferred; user-confirmed binding rule is retained,WARN
+V11c,data_warning,Rows whose wavelength values decrease within a channel,0,0 preferred; file-order binding remains the declared rule,PASS
+V11d,data_warning,D2_CH1 count states above the documented nine peaks,29,0 preferred; extra peaks preserved and first eight assigned,WARN
+V11e,technical,Extra peaks are preserved without raw-value modification,False,False,PASS
+V12-01,technical,PNG/PDF deliverables for F0-1_pavement_3d_sensor_layout,"PNG=(1987, 1788), pixel_std=28.49, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-02,technical,PNG/PDF deliverables for F0-2_sensor_top_view,"PNG=(3050, 1845), pixel_std=21.10, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-03,technical,PNG/PDF deliverables for F0-3_load_positions_by_case,"PNG=(5367, 1558), pixel_std=14.70, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-04,technical,PNG/PDF deliverables for F0-4_data_integrity_heatmap,"PNG=(3586, 4493), pixel_std=87.56, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-05,technical,PNG/PDF deliverables for F0-5_channel_mapping_conflicts,"PNG=(3082, 1668), pixel_std=22.11, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-06,technical,PNG/PDF deliverables for F0-6_load_coordinate_conflicts,"PNG=(4473, 1780), pixel_std=31.09, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V12-07,technical,PNG/PDF deliverables for F0-7_peak_count_instability,"PNG=(4165, 2956), pixel_std=38.26, PDF=True",nonblank PNG>=1200x1000 and valid PDF,PASS
+V13,technical,All Python source files compile,all compiled,no syntax errors,PASS
+V14,technical,Chinese stage report contains all required sections,9,9,PASS
+V15,technical,Report explicitly stops before S1 and records the current acceptance status,"stop=True, status=PASS",S0 stop and PASS,PASS

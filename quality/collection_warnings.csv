@@ -1,0 +1,28 @@
+﻿warning_id,file_id,channel,observed,handling
+W_TIME_GAP,Demod1/50kg单点中心加载.txt,ALL,1 gaps; max dt=2.165 s,Preserve timestamps and rows; review in S1/S2 rather than deleting samples.
+W_TIME_GAP,Demod2/50kg单点中心加载.txt,ALL,1 gaps; max dt=2.116 s,Preserve timestamps and rows; review in S1/S2 rather than deleting samples.
+W_VARIABLE_PEAKS,Demod2/10kg单点中心加载.txt,CH1,counts=9:18104;10:79; transitions=158,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/10kg双点不对称加载.txt,CH1,counts=9:11479;10:6703; transitions=8168,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/10kg双点对称加载.txt,CH1,counts=9:18155;10:27; transitions=54,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/20kg单点中心加载.txt,CH1,counts=9:18178;10:5; transitions=10,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/25kg双点不对称加载.txt,CH1,counts=8:948;9:15525;10:1709; transitions=4113,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/25kg双点对称加载.txt,CH1,counts=9:18179;10:3; transitions=6,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/30kg单点中心加载.txt,CH1,counts=8:150;9:18014;10:18; transitions=326,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/35kg双点对称加载.txt,CH1,counts=9:18144;10:39; transitions=77,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg单点中心加载.txt,CH1,counts=9:18179;10:4; transitions=8,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg单点偏心加载.txt,CH1,counts=9:15453;10:2537;11:192; transitions=3790,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg双点对称加载.txt,CH1,counts=9:18038;10:145; transitions=286,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg纵中心线30cm加载.txt,CH1,counts=9:17976;10:206; transitions=406,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg纵中心线42.5cm加载.txt,CH1,counts=9:13427;10:4754;11:1; transitions=2643,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg纵中心线90cm加载.txt,CH1,counts=9:18025;10:158; transitions=310,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/40kg纵中心线95cm加载.txt,CH1,counts=9:18103;10:79; transitions=158,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/50kg单点中心加载.txt,CH1,counts=8:124;9:17909;10:86; transitions=415,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/5kg单点中心加载.txt,CH1,counts=9:17340;10:842; transitions=1608,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/5kg双点不对称加载.txt,CH1,counts=9:15776;10:2406; transitions=3624,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/5kg双点对称加载.txt,CH1,counts=9:16394;10:1780;11:8; transitions=3034,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/60kg单点中心加载.txt,CH1,counts=8:2;9:17415;10:757;11:9; transitions=1451,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/70kg单点中心加载.txt,CH1,counts=8:108;9:14335;10:3739;11:1; transitions=4717,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,Demod2/80kg单点中心加载.txt,CH1,counts=9:17209;10:967;11:6; transitions=1818,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,demo2/Peaks.20260124185000.txt,CH1,counts=9:81305;10:74; transitions=148,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_VARIABLE_PEAKS,demo2/Peaks.20260124193700.txt,CH1,counts=9:2652; transitions=0,D2_CH1: bind first eight and preserve extras; all other anomalies remain flagged for S1/S2.
+W_SHARED_IP,ALL,ALL,Both demodulator headers contain IP 10.0.0.55; serial numbers are HIAH5Z and HIAH62.,"Use folder and serial number, never IP alone, to distinguish demodulators."

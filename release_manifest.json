@@ -1,0 +1,34 @@
+{
+  "release": "rebuilt-data-v1",
+  "created_utc": "2026-12-29T04:04:06.661800+00:00",
+  "scope": "S0-accepted raw records, sensor/load definitions, quality warnings and audit evidence; S1-S7 not executed",
+  "source_data_commit": "0b3d1ee18791d7a23f7b49b8f8d5452cd21ee5c1",
+  "source_modeling_commit_reviewed_only": "17a78be9d0c6ab13fc428dee221c4ee35e276735",
+  "paper_doi": "10.3390/sym18081324",
+  "raw_txt_files": 50,
+  "loaded_cases": 22,
+  "loaded_records": 44,
+  "no_load_records": 6,
+  "valid_raw_data_rows": 1045718,
+  "structural_sensor_points": 50,
+  "temperature_reference_points": 1,
+  "mapping": "A; confirmed by original Excel and user fig3",
+  "dual_mass_semantics": "PER_POINT_MASS_LABEL",
+  "single_eccentric_coordinate_cm": [
+    60.0,
+    15.0
+  ],
+  "S0_scientific_acceptance": "PASS",
+  "response_matrix_status": "NOT_GENERATED__S2_NOT_EXECUTED",
+  "known_warnings": [
+    "two time-gap records",
+    "D2_CH1 variable peaks",
+    "per-case ambient temperature series unavailable"
+  ],
+  "inventory_excludes": [
+    "file_inventory.csv",
+    "release_manifest.json"
+  ],
+  "file_inventory_sha256": "1ea3cf66e877ed54f90f4429ed61452e11c9812429689d0d9c98a5adee751e5b",
+  "file_count_excluding_manifest_and_inventory": 102
+}

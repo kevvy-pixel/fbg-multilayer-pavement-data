@@ -1,0 +1,10 @@
+{
+  "paper_sha256_verified": true,
+  "user_image_sha256_verified": true,
+  "fig2_structural_points_verified": 50,
+  "fig3_mapping_selected": "A",
+  "d2_ch1_binding": "FILE_ORDER_FIRST_8_SKIP_EXTRA_USER_CONFIRMED",
+  "raw_rows_wavelength_order_decreasing": 0,
+  "remaining_S0_blockers": [],
+  "counts_above_nine_policy": "WARN_AND_PRESERVE__NOT_BLOCKED_BY_USER_CONFIRMED_FIRST_8_RULE"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "User-supplied experimental clarification images",
+  "received_date": "2026-12-29",
+  "files": [
+    {
+      "path": "fig1_raw_data.png",
+      "original_name": "image.png",
+      "sha256": "829584b2467479cc1706f53df1ebb5f0671c7a405786d0e8d94c73e8fff6e9a6",
+      "declared_meaning": "Raw TXT example; per-row channel peak counts determine the following wavelength-value spans."
+    },
+    {
+      "path": "fig2_sensor_positions.png",
+      "original_name": "屏幕截图 2026-12-29 103342.png",
+      "sha256": "2c4ea0db23867f079ea76a29f1a7eedd169963cc000c1a2a948a0090c1c4c219",
+      "declared_meaning": "Physical sensing-point positions."
+    },
+    {
+      "path": "fig3_channel_mapping.png",
+      "original_name": "image.png",
+      "sha256": "c03a2a92011fc54c025e044c46fff615bec46c00b74e2fb687d8253e7ae5daf3",
+      "declared_meaning": "Demodulator/channel/sensor-string mapping and sensing-point counts."
+    }
+  ],
+  "handling": "Original images preserved; OCR output must be cross-checked against raw TXT, Excel, spatial model, and unclear values must not be guessed."
+}

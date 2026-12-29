@@ -1,0 +1,19 @@
+﻿risk_id,topic,evidence,finding,impact,rebuild_rule
+H01,Channel mapping,modeling@main:run_01_build_unified_database.m:132-139; data corrected SENSORS,历史代码将 D1 全标为沥青、D2 CH1-CH3 标为土层（映射 B）；最新 Excel 为映射 A。,层位、方向和坐标可能整体错配,用户图3已确认映射A；历史B只用于差异审计
+H02,Load coordinates,modeling@main:run_01_build_unified_database.m:156-161,双点和偏心坐标硬编码，与最新 spatial_model 不一致。,空间响应与 PDE 荷载项错位,"论文确认双点坐标，用户确认单点偏心 (60,15) cm；历史坐标仅留痕"
+H03,Pseudo zero baseline,modeling@main:run_02_build_response_matrix.m:37-56,以 5 kg 单点中心工况作为二次基线。,得到的是相对 5 kg 增量而非真实零荷载响应,S2 只用同次加载前窗口；增量另标
+H04,Cross-date baseline,modeling@main:run_01_build_unified_database.m:254-281,加载记录直接减历史无荷载统一基线。,日期漂移和温度变化混入结构响应,S1 评价历史基线，S2 使用同次基线
+H05,Peak binding,modeling@main:run_01_build_unified_database.m:271-278,每行排序后取前 N 个峰；可变峰时可能发生点位错位。,空间剖面错绑定,用户图3确认D2_CH1取前8个；10/11峰额外值保留并警告
+H06,Response windows,modeling@main:run_01_build_unified_database.m:284-292,末 30% 作为稳态，全记录正最大值作为峰值，没有加载事件识别和带符号峰值。,初期、末期和峰值口径不一致,S2 重新识别事件和窗口
+H07,Deflection units,modeling@main:run_02_build_response_matrix.m:395-405,应变直接作为曲率积分，缺少中性轴距离；输出使用 a.u.。,不能解释为真实绝对挠度,S4 显式 z、单位和边界零空间，只称相对挠度代理
+H08,Gaussian sign and label,"modeling@main:run_03_gaussian_analysis.m:479-486,528-530",高斯幅值下界为 0，且部分下游把波长拟合场称作位移。,负响应被排除，物理量命名错误,S5 允许带符号幅值并命名波长/微应变响应场
+H09,PDE assumptions,modeling@main:run_05_pde_inversion.m:38-63,z_depth=0.02 m 为假设，传感器覆盖端点被用于 w=0 边界，网格与测点重合。,参数绝对尺度、边界和网格收敛不确定,S6 独立网格收敛、真实边界与中性轴敏感性
+H10,Synthetic baseline figure,modeling@main:run_06_generate_paper_figures.m:40-58,基线图由随机数和指定漂移合成。,不是原始观测证据,新版图件只读取实验结果表
+H11,Hard-coded PDE figure,modeling@main:run_06_generate_paper_figures.m:245-277,应变、预测和残差数组硬编码。,不能验证 PDE 数值结果,S6 从求解器和观测表直接绘图
+H12,Fallback localization,modeling@main:run_06_generate_paper_figures.m:158-171,"缺失峰值位置用固定数组 [62,52,62,62,62] 代替。",掩盖缺失和失败,缺失保留并标记，不填人造结果
+H13,Manual confidence,"modeling@main:run_05_pde_inversion.m:216-224,399-438",置信度等级和矩阵为手工赋值，不是统计不确定性。,不能作为参数可信度证据,S6 由敏感性、可辨识性和重采样计算不确定性
+H14,Corrected branch scope,data@codex/corrected-data-v2:build_corrected_dataset_v2.py:172-194,修正分支虽改为同次基线，但仍沿用映射 B 和硬编码荷载坐标。,不能将整个分支直接当作最新真值,逐项审计，不整包继承
+H15,Derived-table provenance,data@main:reorganized_dataset,当前整理表没有随附完整生成脚本，且荷载坐标与空间模型冲突。,整理表不能替代原始试验日志,新版从原始 TXT 和确认配置重建
+H16,Missing-value handling,data@codex/corrected-data-v2:build_corrected_dataset_v2.py:113-136,历史修正脚本对缺失跟踪值进行最多 30 行双向插值。,插值值可能与真实缺失混淆,S1/S2 分开保存原始缺失掩码和处理值
+H17,Dual-mass assumption,"modeling@codex/corrected-data-pipeline:run_mindlin_feasibility.py, load_vector",历史 Mindlin 可行性代码将文件名质量除以加载点数，等价于假设标签为总质量。,该假设不能反过来证明双点标签语义,论文第7页确认双点标签为每点质量，历史总质量假设不采用
+H18,Historical feasibility dependencies,modeling@codex/corrected-data-pipeline:run_corrected_baselines.py and run_mindlin_feasibility.py,相关脚本导入仓库中不存在的 ZeroObservationSparse_v34/run_zero_observation，且涉及本次排除的学习方法。,历史实验记录不能仅凭当前仓库完整复现，也不属于本次技术范围,只登记，不执行、不纳入 S0-S7

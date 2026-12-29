@@ -1,0 +1,10 @@
+{
+  "stage": "S0",
+  "pipeline_execution_status": "PASS",
+  "scientific_acceptance_status": "PASS",
+  "next_stage_unlocked": true,
+  "technical_failures": 0,
+  "scientific_blockers": [],
+  "warnings": 3,
+  "note": "All physical definitions are confirmed; S1 still requires an explicit user go-ahead."
+}

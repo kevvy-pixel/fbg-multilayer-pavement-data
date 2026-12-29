@@ -1,0 +1,5 @@
+﻿demodulator,record_kind,n_files,n_valid_data_rows,n_unparsable_data_rows,n_value_count_mismatch_rows,n_nonmonotonic_timestamps,n_duplicate_timestamps,n_time_gaps_gt_2x_median,n_nonfinite_wavelengths,n_channel_file_groups_with_variable_count,n_peak_count_transitions,min_expected_count_ratio
+Demod1,loaded_case,22,399943,0,0,0,0,1,0,0,0,1.0
+Demod2,loaded_case,22,399949,0,0,0,0,1,0,22,37180,0.0
+demo1,no_load,4,161795,0,0,0,0,0,0,0,0,1.0
+demo2,no_load,2,84031,0,0,0,0,0,0,2,148,0.0

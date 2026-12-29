@@ -1,0 +1,82 @@
+{
+  "paper": {
+    "path": "_source/references/symmetry-18-01324.pdf",
+    "sha256": "0456f9e8ac98b4847bc9922e42452040c845ca10708eb4758eef9043f459b982",
+    "doi": "10.3390/sym18081324",
+    "title": "Baseline Response Characterization and Relative Vertical Displacement Reconstruction of Multi-Layer Asphalt Pavements Based on Quasi-Distributed FBG Monitoring Information",
+    "coordinate_evidence": {
+      "page": 7,
+      "section": "2.3 and Table 3",
+      "DualSymmetric": [[60.0, 15.0], [60.0, 35.0]],
+      "DualAsymmetric": [[40.0, 15.0], [80.0, 35.0]]
+    },
+    "dual_mass_evidence": {
+      "page": 7,
+      "quote": "For the two-point loading cases, a 25 kg weight was applied at each loading point, corresponding to an equivalent load of approximately 245 N per point and a total equivalent load of approximately 490 N.",
+      "semantics": "PER_POINT_MASS_LABEL",
+      "directly_documented_label_kg": 25.0,
+      "extension_to_other_dual_labels": "Same-source filename convention confirmed by user; not individually enumerated in the paper.",
+      "g_m_s2": 9.8
+    },
+    "calibration_evidence": {
+      "page": 9,
+      "k_epsilon_relative": 0.79,
+      "k_T_per_degC": 7.55e-6,
+      "note": "Per-case ambient temperature series is not present in the repository and remains a downstream input requirement."
+    },
+    "neutral_axis_evidence": {
+      "pages": "11-12",
+      "zn_from_bottom_m": 0.2483,
+      "asphalt_d_m": 0.0117,
+      "soil_d_m": -0.1183,
+      "note": "Representative rather than experimentally measured moduli; sensitivity analysis remains required."
+    }
+  },
+  "user_images": {
+    "manifest": "_source/references/user_supplied/manifest.json",
+    "fig1": {
+      "path": "_source/references/user_supplied/fig1_raw_data.png",
+      "sha256": "829584b2467479cc1706f53df1ebb5f0671c7a405786d0e8d94c73e8fff6e9a6",
+      "meaning": "Per-row channel counts determine wavelength-value spans."
+    },
+    "fig2": {
+      "path": "_source/references/user_supplied/fig2_sensor_positions.png",
+      "sha256": "2c4ea0db23867f079ea76a29f1a7eedd169963cc000c1a2a948a0090c1c4c219",
+      "meaning": "PointIndex and coordinates for all 50 structural sensing points.",
+      "ocr_json": "S0_Data_Audit/config/ocr/fig2_sensor_positions.json"
+    },
+    "fig3": {
+      "path": "_source/references/user_supplied/fig3_channel_mapping.png",
+      "sha256": "c03a2a92011fc54c025e044c46fff615bec46c00b74e2fb687d8253e7ae5daf3",
+      "meaning": "Mapping A and channel point counts; D2_CH1 uses the first eight peaks and skips the ninth.",
+      "ocr_json": "S0_Data_Audit/config/ocr/fig3_channel_mapping.json"
+    }
+  },
+  "user_confirmations": {
+    "single_eccentric_coordinate": {
+      "case_id": "40kg单点偏心加载",
+      "coordinate_cm": [60.0, 15.0],
+      "date": "2026-12-29",
+      "evidence": "User explicitly confirmed the coordinate as (60,15) cm in the conversation.",
+      "status": "CONFIRMED_BY_USER"
+    }
+  },
+  "confirmed_mapping_A": {
+    "D1_CH1": ["SAL1", "Asphalt", "Longitudinal", 8],
+    "D1_CH2": ["SAT1", "Asphalt", "Transverse", 6],
+    "D1_CH3": ["SSL1", "Soil", "Longitudinal", 8],
+    "D1_CH4": ["SST", "Soil", "Transverse", 6],
+    "D2_CH1": ["SAL2", "Asphalt", "Longitudinal", 8],
+    "D2_CH2": ["SAT2", "Asphalt", "Transverse", 6],
+    "D2_CH3": ["SSL2", "Soil", "Longitudinal", 8],
+    "D2_CH4": ["Temperature", "Temperature", "Temperature", 1]
+  },
+  "peak_binding": {
+    "default_rule": "FILE_ORDER_BY_CHANNEL_AND_POINTINDEX_USER_CONFIRMED",
+    "D2_CH1_rule": "FILE_ORDER_FIRST_8_SKIP_EXTRA_USER_CONFIRMED",
+    "D2_CH1_documented_raw_peak_count": 9,
+    "D2_CH1_physical_point_count": 8,
+    "extra_peak_policy": "Never alter raw values. Preserve all extra peaks in audit tables; use only the first eight for downstream point mapping; flag counts above nine for review.",
+    "counts_above_nine_status": "WARN_REVIEW_NOT_A_SILENT_DELETION"
+  }
+}
